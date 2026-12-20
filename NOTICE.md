@@ -1,6 +1,6 @@
 # Third-party material
 
-The MIT license in `LICENSE` covers the code in this repository. It does not cover the material below.
+The MITNC-1.0 license in `LICENSE` covers only the original code in this repository. It does not cover the material below.
 
 ## SoccerNet Game State Reconstruction 2025
 

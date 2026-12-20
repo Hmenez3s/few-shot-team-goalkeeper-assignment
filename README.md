@@ -1,6 +1,6 @@
 # FewShot-R18: few-shot team and goalkeeper assignment
 
-![License: MIT](https://img.shields.io/badge/code%20license-MIT-0f766e)
+[![Code license: MITNC-1.0](https://img.shields.io/badge/code%20license-MITNC--1.0-0f766e)](LICENSE)
 ![Dataset: SoccerNet GSR 2025](https://img.shields.io/badge/dataset-SoccerNet%20GSR%202025-334155)
 ![Backbone: ResNet-18](https://img.shields.io/badge/backbone-ResNet--18-334155)
 
@@ -213,4 +213,6 @@ See [`dataset-audit/`](dataset-audit/) for the standalone audit and [SoccerNet i
 
 ## License
 
-Code: [MIT](LICENSE). Dataset, video frames and ImageNet weights: see [NOTICE.md](NOTICE.md).
+Original code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Dataset, video frames and ImageNet weights: see [NOTICE.md](NOTICE.md).
+
+MITNC-1.0 is source-available, not OSI open source. It excludes Anthropic and the other parties defined in Section 2. It does not revoke rights already granted under MIT for earlier versions.
